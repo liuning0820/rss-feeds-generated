@@ -1,61 +1,87 @@
-<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
-  <title>shumeipai</title>
-  <link>https://shumeipai.nxez.com/</link>
-  <description>Scraped feed provided by aaronsw.com</description>
-  <item>
-    <title>Ê÷İ®ÅÉ 4 ºÍÊ÷İ®ÅÉ 5 µÄ 2GB ÄÚ´æĞÍºÅÊÛ¼ÛÉÏÕÇ</title>
-    <link>https://shumeipai.nxez.com/2026/10/02/price-increases-for-2gb-raspberry-pi-4-and-raspberry-pi-5.html</link>
-  </item>
-  <item>
-    <title>°Í¿ËÄÚ¶û´óÑ§ Baja Èü³µÊı¾İ²É¼¯£¨DAQ£©ÌôÕ½Èü</title>
-    <link>https://shumeipai.nxez.com/2026/08/16/bucknell-university-baja-sae-data-acquisition-daq-challenge.html</link>
-  </item>
-  <item>
-    <title>Raspberry Pi OS  6.2 µÄ°²È«¸üĞÂ</title>
-    <link>https://shumeipai.nxez.com/2026/05/06/raspberry-pi-os-62-security-update.html</link>
-  </item>
-  <item>
-    <title>ÄÚ´æ³É±¾Æß±¶ÉÏÕÇ£¬Ê÷İ®ÅÉµ÷¼ÛÍ¬Ê±ÍÆ³ö 3G ÄÚ´æ°æÒÔ½µµÍÓÃ»§¸ºµ£</title>
-    <link>https://shumeipai.nxez.com/2026/04/01/a-new-3gb-raspberry-pi-4-and-more-memory-driven-price-increases.html</link>
-  </item>
-  <item>
-    <title>Ê÷İ®ÅÉÉÏÔËĞĞ OpenClaw ¿ªÆô AI agent</title>
-    <link>https://shumeipai.nxez.com/2026/03/08/turn-your-raspberry-pi-into-an-ai-agent-with-openclaw.html</link>
-  </item>
-  <item>
-    <title>ÎªÊ÷İ®ÅÉ 5 ×Ô¶¨Òå¿ª»ú»­ÃæµÄ·½·¨</title>
-    <link>https://shumeipai.nxez.com/2026/01/18/how-to-customize-the-boot-screen-for-raspberry-pi-5.html</link>
-  </item>
-  <item>
-    <title>ÓÖÓÖÕÇ¼ÛÁË£¬¡¸Àí²Æ²úÆ·¡¹Ê÷İ®ÅÉÓĞµãÎŞÄÎ</title>
-    <link>https://shumeipai.nxez.com/2025/12/04/1gb-raspberry-pi-5-now-available-at-45-and-memory-driven-price-rises.html</link>
-  </item>
-  <item>
-    <title>Ê÷İ®ÅÉ¾µÏñ¹¤¾ß Raspberry Pi Imager 2.0 ·¢²¼</title>
-    <link>https://shumeipai.nxez.com/2025/11/26/raspberry-pi-imager-v2.html</link>
-  </item>
-  <item>
-    <title></title>
-    <link>http://link.nxez.com/buy/raspberry-pi</link>
-  </item>
-  <item>
-    <title></title>
-    <link>http://link.nxez.com/buy/raspberry-pi-cm4</link>
-  </item>
-  <item>
-    <title></title>
-    <link>http://link.nxez.com/buy/complete-experimental-kit-of-raspberry-pi-pico</link>
-  </item>
-  <item>
-    <title>HiFi DAC À©Õ¹°å</title>
-    <link>https://shumeipai.nxez.com/hifidac-hat-for-raspberry-pi</link>
-  </item>
-  <item>
-    <title>Ê÷İ®ÅÉÉãÏñÍ·Ì×¼ş</title>
-    <link>http://link.nxez.com/quwj/products-rpi-zero-cam-kit</link>
-  </item>
-  <item>
-    <title>HiFi DAC Zero À©Õ¹°å</title>
-    <link>https://shumeipai.nxez.com/hifidac-zero-hat-for-raspberry-pi</link>
-  </item>
-</channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>shumeipai</title>
+    <link>https://shumeipai.nxez.com/</link>
+    <description>Synthetic feed generated from https://shumeipai.nxez.com/</description>
+    <lastBuildDate>Tue, 01 Dec 2026 11:49:19 GMT</lastBuildDate>
+    <generator>RSS Feed Generator (synthetic feed)</generator>
+    <item>
+      <title>æ ‘è“æ´¾ Zero 3W å’Œ æ ‘è“æ´¾ 4A+ äº§å“çº¿ç´¢éœ²å‡º</title>
+      <link>https://shumeipai.nxez.com/2026/10/29/clues-surface-for-raspberry-pi-zero-3-w-and-raspberry-pi-4a.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/10/29/clues-surface-for-raspberry-pi-zero-3-w-and-raspberry-pi-4a.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>æ ‘è“æ´¾ 4 å’Œæ ‘è“æ´¾ 5 çš„ 2GB å†…å­˜å‹å·å”®ä»·ä¸Šæ¶¨</title>
+      <link>https://shumeipai.nxez.com/2026/10/02/price-increases-for-2gb-raspberry-pi-4-and-raspberry-pi-5.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/10/02/price-increases-for-2gb-raspberry-pi-4-and-raspberry-pi-5.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>å·´å…‹å†…å°”å¤§å­¦ Baja èµ›è½¦æ•°æ®é‡‡é›†ï¼ˆDAQï¼‰æŒ‘æˆ˜èµ›</title>
+      <link>https://shumeipai.nxez.com/2026/08/16/bucknell-university-baja-sae-data-acquisition-daq-challenge.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/08/16/bucknell-university-baja-sae-data-acquisition-daq-challenge.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>Raspberry Pi OS  6.2 çš„å®‰å…¨æ›´æ–°</title>
+      <link>https://shumeipai.nxez.com/2026/05/06/raspberry-pi-os-62-security-update.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/05/06/raspberry-pi-os-62-security-update.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>å†…å­˜æˆæœ¬ä¸ƒå€ä¸Šæ¶¨ï¼Œæ ‘è“æ´¾è°ƒä»·åŒæ—¶æ¨å‡º 3G å†…å­˜ç‰ˆä»¥é™ä½ç”¨æˆ·è´Ÿæ‹…</title>
+      <link>https://shumeipai.nxez.com/2026/04/01/a-new-3gb-raspberry-pi-4-and-more-memory-driven-price-increases.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/04/01/a-new-3gb-raspberry-pi-4-and-more-memory-driven-price-increases.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>æ ‘è“æ´¾ä¸Šè¿è¡Œ OpenClaw å¼€å¯ AI agent</title>
+      <link>https://shumeipai.nxez.com/2026/03/08/turn-your-raspberry-pi-into-an-ai-agent-with-openclaw.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/03/08/turn-your-raspberry-pi-into-an-ai-agent-with-openclaw.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>ä¸ºæ ‘è“æ´¾ 5 è‡ªå®šä¹‰å¼€æœºç”»é¢çš„æ–¹æ³•</title>
+      <link>https://shumeipai.nxez.com/2026/01/18/how-to-customize-the-boot-screen-for-raspberry-pi-5.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2026/01/18/how-to-customize-the-boot-screen-for-raspberry-pi-5.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>åˆåˆæ¶¨ä»·äº†ï¼Œã€Œç†è´¢äº§å“ã€æ ‘è“æ´¾æœ‰ç‚¹æ— å¥ˆ</title>
+      <link>https://shumeipai.nxez.com/2025/12/04/1gb-raspberry-pi-5-now-available-at-45-and-memory-driven-price-rises.html</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/2025/12/04/1gb-raspberry-pi-5-now-available-at-45-and-memory-driven-price-rises.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>HiFi DAC æ‰©å±•æ¿</title>
+      <link>https://shumeipai.nxez.com/hifidac-hat-for-raspberry-pi</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/hifidac-hat-for-raspberry-pi</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>æ ‘è“æ´¾æ‘„åƒå¤´å¥—ä»¶</title>
+      <link>http://link.nxez.com/quwj/products-rpi-zero-cam-kit</link>
+      <guid isPermaLink="true">http://link.nxez.com/quwj/products-rpi-zero-cam-kit</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+    <item>
+      <title>HiFi DAC Zero æ‰©å±•æ¿</title>
+      <link>https://shumeipai.nxez.com/hifidac-zero-hat-for-raspberry-pi</link>
+      <guid isPermaLink="true">https://shumeipai.nxez.com/hifidac-zero-hat-for-raspberry-pi</guid>
+      <pubDate>Tue, 01 Dec 2026 11:49:19 GMT</pubDate>
+      <!-- date-estimated -->
+    </item>
+  </channel>
+</rss>
